@@ -20,4 +20,4 @@ tracing-subscriber = { version = "0.3.23", default-features = false, features = 
 
 [target."cfg(windows)".dependencies]
 # The organization's policy key; same version as the application.
-windows-registry = "0.100.0"
+windows-registry = "0.101.0"
